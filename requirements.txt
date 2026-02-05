@@ -1,0 +1,31 @@
+# MNIST Deep Learning Requirements
+# For Image Classification, Regularization, and CNN projects
+
+# Deep Learning Frameworks
+tensorflow>=2.10.0
+keras>=2.10.0
+
+# Data Processing
+numpy>=1.21.0
+pandas>=1.3.0
+
+# Visualization
+matplotlib>=3.3.0
+seaborn>=0.11.0
+
+# Machine Learning & Metrics
+scikit-learn>=0.24.0
+
+# Image Processing
+pillow>=8.0.0
+
+# Jupyter
+jupyter>=1.0.0
+ipykernel>=6.0.0
+
+# Optional: For advanced features
+# tensorboard>=2.10.0  # Training visualization
+# tensorflow-datasets>=4.0.0  # Additional datasets
+
+# GPU Support (optional)
+# tensorflow-gpu>=2.10.0
